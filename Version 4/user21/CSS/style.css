@@ -1,5 +1,5 @@
 .button {
-	background-color: #4CAF50;
+	background-color: #05085f;
 	border: none;
 	color: white;
 	padding: 20px;
@@ -18,9 +18,29 @@
 .button2 {
 	border-radius: 30%;
 }
-
+.button-water{
+	width: 100px;
+	height: 50px;
+	background-color: rgb(55, 128, 131);
+	border: 2px solid black; 
+	border-radius: 55% 45% 60% 40% / 50% 60% 40% 50%;
+}
+.button-air {
+	 width: 100px;
+    height: 100px;
+    background-color: pink;
+    border: none;
+    border-radius: 40% 60% 65% 35% / 45% 40% 60% 55%;
+}
+.button-fire { 
+	width: 100px;
+	height: 100px;
+	background-color: rgb(182, 90, 123);
+	border: none;
+	border-radius: 40% 60% 65% 35% / 45% 40% 60% 55%;
+}
 .red {
-	background-color: #ff0000;
+	background-color: #362121;
 }
 
 td{
