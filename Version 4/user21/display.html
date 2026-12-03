@@ -53,13 +53,45 @@
             padding: 2px 16px;
         }
         
-        .paragraph {
+        .paragraph p{
             font-family: Arial, Helvetica, sans-serif;
+            display: inline;
         }
         
         .orange {
             color: orange;
         }
+       .people-container {
+            display: flex !important;
+            flex-direction: row !important;
+            justify-content: flex-start;
+            align-items: flex-start;
+            gap: 20px;
+            flex-wrap: nowrap;
+            
+        }
+        .nameplate {
+             white-space: nowrap;
+        }
+
+        .people-container .card {
+            width: 32%;
+            flex: 0 0 32%;
+            margin-bottom: .6em;
+        }
+        .nameplate {
+            white-space: nowrap;
+        }
+
+        .people-container .card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .card {
+            width: 300px;
+        }      
     </style>
 </head>
 
@@ -112,7 +144,7 @@
         </div>
 
         <h2>People</h2>
-
+        <div> 
         <div class="card">
             <img src="https://github.com/rmainhar/SHS_WebDevelopment/blob/master/Version4.0/user00/images/img_avatar.png?raw=true" alt="Avatar John" style="width:100%;">
             <div class="nameplate">
@@ -127,12 +159,13 @@
                 <p>Computer Scientist</p>
             </div>
         </div>
-        <div class="card" style="display: none;">
+        <div class="card">
             <img src="https://github.com/rmainhar/SHS_WebDevelopment/blob/master/Version4.0/user00/images/img_avatar3.png?raw=true" alt="Avatar Linux" style="width:100%;">
             <div class="nameplate">
                 <h4><b>Sir Linux Penguin</b></h4>
                 <p>Senior Computer Network Architect</p>
             </div>
+        </div>
         </div>
         <!--↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ Make sure all your content is above this line ↑↑↑↑↑↑↑↑↑-->
     </main>
