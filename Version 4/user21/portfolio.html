@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <!--Version 4.0
-        Name:
+        Name: Maryam
         Date Completed:
     -->
 
@@ -25,6 +25,7 @@
     <!-- Custom -->
     <link rel="stylesheet" href="CSS/style.css">
     <link rel="stylesheet" href="CSS/gallery.css">
+    <link rel="stylesheet" href="CSS/rainbow.css">
 
     <!-- JavaScript -->
     <!-- These are needed to get the responsive menu to work -->
@@ -43,6 +44,42 @@
         
         #rainbow {
             width: 100%;
+        }
+        #knowledge > * {
+            border: 3px rgb(0, 0, 0) solid;
+        }
+        p + * {
+            background-color: #51aece;
+        }
+        #knowledge li::marker{
+            color: rgb(130, 52, 70);
+        }
+        #knowledge li::marker{
+            content:"😜 ";
+        }
+        td:hover {
+            background-color: black;
+        }
+        .social-icons a:hover {
+            transform: scale(1.3);
+            color: rgb(69, 8, 43);
+        }
+        h1:hover {
+            color: blue;
+        } 
+        p:hover {
+            color: rgb(95, 48, 106);
+        } 
+        li:hover {
+            color: rgb(16, 61, 53);
+            cursor: pointer;
+        }
+        li:hover::marker {
+            color: red;
+        }
+        #knowledge li:hover::marker {
+            content: "• ";
+            color: rgb(43, 10, 39);
         }
     </style>
 </head>

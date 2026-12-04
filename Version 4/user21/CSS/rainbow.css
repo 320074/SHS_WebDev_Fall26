@@ -1,25 +1,25 @@
 .background-red {
-    background-color: red;
+    background-color: rgb(175, 80, 80);
 }
 
 .background-orange {
-    background-color: orange;
+    background-color: rgb(184, 177, 222);
 }
 
 .background-yellow {
-    background-color: yellow;
+    background-color: rgb(187, 187, 122);
 }
 
 .background-green {
-    background-color: green;
+    background-color: rgb(150, 202, 150);
 }
 
 .background-blue {
-    background-color: blue;
+    background-color: rgb(47, 113, 139);
 }
 
 .background-indigo {
-    background-color: indigo;
+    background-color: rgb(181, 111, 232);
 }
 
 .background-violet {
