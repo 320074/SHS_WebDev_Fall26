@@ -1,4 +1,4 @@
-@import url(https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap);
+@import url('https://fonts.googleapis.com/css2?family=Kedebideri:wght@400;500;600;700;800;900&family=Life+Savers:wght@400;700;800&display=swap');
 * {
   box-sizing: border-box;
 }
@@ -39,7 +39,7 @@
   transform: rotateY(180deg);
 }
 
-img {
+img{
   width: 100%;
 }
 
@@ -67,6 +67,12 @@ a {
 p.caption {
   position: absolute;
   bottom: 1vh;
+}
+
+.description {
+  font-size: 0.9em;
+  padding: 0 20px 20px 20px;
+  text-align: left;
 }
 
 .description {
