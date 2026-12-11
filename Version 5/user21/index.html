@@ -210,45 +210,82 @@
 
     <body>
         <a class="skip-main" tabindex="0" href="#main">Skip to main content</a>
-        <!---------------------------------- Begin the nav-bar ----------------------------------->
-        <nav class="navbar navbar-expand-md navbar-dark bg-dark">
-            <div class="container-fluid">
-                <a href="http://shakonet.isd720.com" class="navbar-brand">WebDev</a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
 
-                <div class="collapse navbar-collapse" id="collapsibleNavbar">
-                    <ul class="navbar-nav me-auto">
-                        <!--↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ Edit These Items in your NavBar ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓-->
-                        <li class="nav-item">
-                            <a href="#" class="nav-link active">Home</a>
+<!---------------------------------- Begin the nav-bar ----------------------------------->
+<nav class="navbar navbar-expand-md navbar-dark" style="background: linear-gradient(90deg, #1d5e6f, #42729c); padding: 15px 25px;">
+
+    <div class="container-fluid">
+
+        <!-- Brand -->
+        <a href="http://shakonet.isd720.com" class="navbar-brand fw-bold fs-3">
+            WebDev.
+        </a>
+
+        <!-- Mobile button -->
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#collapsibleNavbar">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Navbar items -->
+        <div class="collapse navbar-collapse" id="collapsibleNavbar">
+
+            <ul class="navbar-nav me-auto ms-md-4">
+
+                <!-- Home -->
+                <li class="nav-item">
+                    <a href="#" class="nav-link active px-3" style="font-weight: bold;">
+                        Home
+                    </a>
+                </li>
+
+                <!-- Dropdown -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle px-3" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        Link
+                    </a>
+
+                    <ul class="dropdown-menu shadow">
+                        <li>
+                            <a class="dropdown-item" href="#">Action</a>
                         </li>
-                        <li class="nav-item dropdown">
-                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                            Link
+                        <li>
+                            <a class="dropdown-item" href="#">Another action</a>
+                        </li>
+                        <li><hr class="dropdown-divider"></li>
+                        <li>
+                            <a class="dropdown-item" href="#">
+                                Something else here
                             </a>
-                            <ul class="dropdown-menu">
-                                <li><a class="dropdown-item" href="#">Action</a></li>
-                                <li><a class="dropdown-item" href="#">Another action</a></li>
-                                <li>
-                                    <hr class="dropdown-divider">
-                                </li>
-                                <li><a class="dropdown-item" href="#">Something else here</a></li>
-                            </ul>
                         </li>
-                        <li class="nav-item">
-                            <a href="mailto:sample@gmail.com?Subject=Hello" class="nav-link disabled" tabindex="-1">Contact</a>
-                        </li>
-                        <!--↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ Edit These Items in your NavBar ↑↑↑↑↑↑↑↑↑↑↑↑↑↑-->
                     </ul>
-                    <form class="d-flex">
-                        <button class="btn btn-primary" type="button">Login</button>
-                    </form>
-                </div>
-            </div>
-        </nav>
-        <!---------------------------------- End the nav-bar ------------------------------------->
+                </li>
+
+                <!-- Contact -->
+                <li class="nav-item">
+                    <a href="mailto:sample@gmail.com?Subject=Hello" class="nav-link px-3">
+                        Contact
+                    </a>
+                </li>
+
+            </ul>
+
+            <!-- Login button - only one -->
+            <form class="d-flex">
+                <button class="btn fw-bold px-4"
+                    style="background-color: #8cd2dc;
+                    color: #20243b; border-radius: 10px;"
+                    type="button">
+                    Login
+                </button>
+            </form>
+
+        </div>
+    </div>
+</nav>
+<!---------------------------------- End the nav-bar ------------------------------------->
+
         <div id="main" class="hidden" tabindex="-1"></div>
         <!---------Jumbotron---------------------------------------------->
         <header class="p-5 bg-primary-subtle text-black" name="Jumbotron">
