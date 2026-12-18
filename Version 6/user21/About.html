@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<!--Version 6.0
+        Name:
+        Date Completed:
+    -->
+
+<head>
+
+    <title>Our Friend Group ## </title>
+
+    <!-- Meta -->
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="SHS WebDev Version 6.0">
+
+    <!-- CSS -->
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Animate -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.7.2/animate.min.css">
+    <!-- Custom -->
+    <link rel="stylesheet" href="CSS/style.css">
+
+    <!-- JavaScript -->
+    <!-- These are needed to get the responsive menu to work -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.11.8/umd/popper.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+
+    <style> 
+        section p {
+    font-size: 16px;
+}
+
+/* General Page Style */
+body {
+    margin: 0;
+    background-color: #FFF9F5;
+    font-family: Arial, sans-serif;
+    color: #82657f;
+}
+
+/* Navigation Bar */
+nav {
+    background-color: #8f7c88;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #8f7c88;
+}
+
+/* Main Content */
+main {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* Welcome Section */
+main > section:first-child {
+    background-color: #8f7c88;
+    border-radius: 20px;
+    margin-top: 30px;
+    padding: 60px 30px !important;
+}
+
+h1 {
+    color: #000000;
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+section p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #000000;
+}
+
+/* Who We Are Section */
+main > section:nth-child(2) {
+    padding: 45px 20px !important;
+}
+
+h2 {
+    color: #000000;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+main > section:nth-child(2) p {
+    color: #030004;
+}
+
+/* Meet the Friends */
+.meet-friends {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.friend-card {
+    background-color: #8f7c88;
+    border: 1px solid #000000;
+    border-radius: 18px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(48, 36, 61, 0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.friend-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 18px rgba(48, 36, 61, 0.15);
+}
+
+.friend-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.friend-card h3 {
+    color: #000000;
+    font-size: 21px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.friend-card p {
+    color: #000001;
+    margin-bottom: 8px;
+}
+
+/* Smaller Screens */
+@media (max-width: 768px) {
+    .meet-friends {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    nav {
+        gap: 18px;
+    }
+}
+
+@media (max-width: 500px) {
+    .meet-friends {
+        grid-template-columns: 1fr;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+}
+
+.who-we-are {
+    background-color: #8f7c88;
+    padding: 45px 35px;
+    border-radius: 48% 52% 30% 60% / 55% 40% 60% 45%;
+    text-align: center;
+    max-width: 750px;
+    margin: 50px auto;
+}
+
+    </style>
+</head>
+
+<body>
+
+    <nav>
+    <a href="Home.html">Our friend group</a>
+    <a href="About.html">About Us</a>
+    <a href="Memories.html">Our Memories</a>
+    <a href="Favorites.html">Our Favorites</a>
+    <a href="Gallery.html">Gallery</a>
+</nav>
+
+
+    <main>
+        <section class="display-4 fw-bold text-center p-5 rounded-4">
+            <h1> Get to Know Us</h1>
+            <p> 
+            Welcome to our About Us page! We are a group of friends with different personalities, interests, and stories. This website is 
+            a little space where we can introduce ourselves, share our favorite things, and show some of our favorite memories together.
+            </p>
+        </section>
+
+        <section class="who-we-are">
+            <h2 class="text-center mb-4">Who We Are</h2>
+            <p>
+            Here's a little more about our friend group
+            </p>
+    </section>
+
+        <section class="container my-5">
+
+        <h2 class="text-center mb-4">Meet the Friends</h2>
+
+        <div class="meet-friends">
+            <div class="friend-card">
+                <h3>Friend 1</h3>
+                <img src="images/friend1.jpg" alt="Friend 1">
+                <p><strong>Name:</strong> Maryam</p>
+                <p><strong>Birthday:</strong> December 15, 2011</p>
+                <p><strong>Grade:</strong> 9th Grade</p>
+            <p><strong>Personality:</strong> Wise</p>
+        </div>
+
+        <div class="friend-card">
+            <h3>Friend 2</h3>
+            <img src="images/friend2.jpg" alt="Friend 2">
+            <p><strong>Name:</strong> Selena</p>
+            <p><strong>Birthday:</strong> April 10, 2012</p>
+            <p><strong>Grade:</strong> 9th Grade</p>
+            <p><strong>Personality:</strong> Articulate</p>
+        </div>
+        
+        <div class="friend-card">
+            <h3>Friend 3</h3>
+            <img src="images/friend3.jpg" alt="Friend 3">
+            <p><strong>Name:</strong> Christina</p>
+            <p><strong>Birthday:</strong> April 10, 2012</p>
+            <p><strong>Grade:</strong> 9th Grade</p>
+            <p><strong>Personality:</strong> Magnetic</p>
+        </div>
+        
+        <div class="friend-card">
+            <h3>Friend 4</h3>
+            <img src="images/friend4.jpg" alt="Friend 4">
+            <p><strong>Name:</strong> Lilly</p>
+            <p><strong>Birthday:</strong> March 1, 2011</p>
+            <p><strong>Grade:</strong> 9th Grade</p>
+            <p><strong>Personality:</strong> Unpretentious</p>
+        </div>
+
+        <div class="friend-card">
+            <h3>Friend 5</h3>
+            <img src="images/friend5.jpg" alt="Friend 5">
+            <p><strong>Name:</strong> Haddy</p>
+            <p><strong>Birthday:</strong> January 24, 2012</p>
+            <p><strong>Grade:</strong> 9th Grade</p>
+            <p><strong>Personality:</strong> Creative</p>
+        </div>
+
+        <div class="friend-card">
+            <h3>Friend 6</h3>
+            <img src="images/friend6.jpg" alt="Friend 6">
+            <p><strong>Name:</strong> Harreit</p>
+            <p><strong>Birthday:</strong> January 11, 2012</p>
+            <p><strong>Grade:</strong> 9th Grade</p>
+            <p><strong>Personality:</strong> Courageous</p>
+        </div>  
+
+        <div class="friend-card">
+            <h3>Friend 7</h3>
+            <img src="images/friend7.jpg" alt="Friend 7">
+            <p><strong>Name:</strong> Charity</p>
+            <p><strong>Birthday:</strong> February 28, 2011</p>
+            <p><strong>Grade:</strong> 9th Grade</p>
+            <p><strong>Personality:</strong> Humble</p>
+        </div>
+
+        <div class="friend-card">
+            <h3>Friend 8</h3>
+            <img src="images/friend8.jpg" alt="Friend 8">
+            <p><strong>Name:</strong> Olivia</p>
+            <p><strong>Birthday:</strong> July 18, 2011</p>
+            <p><strong>Grade:</strong> 9th Grade</p>
+            <p><strong>Personality:</strong> Considerate</p>
+        </div>
+
+        <div class="friend-card">
+            <h3>Friend 9</h3>
+            <img src="images/friend9.jpg" alt="Friend 9">
+            <p><strong>Name:</strong> Nhi</p>
+            <p><strong>Birthday:</strong> November 24, 2011</p>
+            <p><strong>Grade:</strong> 9th Grade</p>
+            <p><strong>Personality:</strong> Empathetic</p>
+        </div>
+
+        <div class="friend-card">
+            <h3>Friend 10</h3>
+            <img src="images/friend10.jpg" alt="Friend 10">
+            <p><strong>Name:</strong> Sansana</p>
+            <p><strong>Birthday:</strong> September 1, 2009</p>
+            <p><strong>Grade:</strong> 11th Grade</p>
+            <p><strong>Personality:</strong> Charismatic</p>
+        </div>  
+
+        <div class="friend-card">
+            <h3>Friend 11</h3>
+            <img src="images/friend11.jpg" alt="Friend 11">
+            <p><strong>Name:</strong> Helen</p>
+            <p><strong>Birthday:</strong> September 15, 2011</p>
+            <p><strong>Grade:</strong> 9th Grade</p>
+            <p><strong>Personality:</strong> Stylish</p>
+        </div>
+
+        <div class="friend-card">
+            <h3>Friend 12</h3>
+            <img src="images/friend12.jpg" alt="Friend 12">
+            <p><strong>Name:</strong> Liaba</p>
+            <p><strong>Birthday:</strong> October 4, 2011</p>
+            <p><strong>Grade:</strong> 9th Grade</p>
+            <p><strong>Personality:</strong> Confident</p>
+        </div>
+
+        <div class="friend-card">
+            <h3>Friend 13</h3>
+            <img src="images/friend13.jpg" alt="Friend 13">
+            <p><strong>Name:</strong> Eve</p>
+            <p><strong>Birthday:</strong> May 28, 2011</p>
+            <p><strong>Grade:</strong> 9th Grade</p>
+            <p><strong>Personality:</strong> Vivacious</p>
+        </div>
+
+        <div class="friend-card">
+            <h3>Friend 14</h3>
+            <img src="images/friend14.jpg" alt="Friend 14">
+            <p><strong>Name:</strong> Kevin</p>
+            <p><strong>Birthday:</strong> May 13, 2012</p>
+            <p><strong>Grade:</strong> 9th Grade</p>
+            <p><strong>Personality:</strong> Optimistic</p>
+        </div>
+        
+    </section>
+        
+    </main>
+</body>
+</html>
