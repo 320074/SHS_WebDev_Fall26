@@ -33,39 +33,23 @@
 <style>
 
 /* Navbar */
-.navbar {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 18px 40px;
-    background-color: #f8eaf1;
-    border-radius: 20px;
+nav {
+    background-color: #806b78;
+    padding: 18px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
 }
 
-.logo {
+nav a {
+    color: #000000;
     text-decoration: none;
-    color: #a66d89;
-    font-size: 20px;
-    font-weight: bold;
+    margin: 12px;
+    font-weight: 500;
+    transition: color 0.3s;
 }
 
-.navbar ul {
-    display: flex;
-    gap: 25px;
-    list-style: none;
-    margin: 0;
-    padding: 0;
-}
-
-.navbar ul a {
-    text-decoration: none;
-    color: #80566f;
-    font-size: 15px;
-    transition: 0.3s;
-}
-
-.navbar ul a:hover {
-    color: #d18eaf;
+nav a:hover {
+    color: #000000;
 }
 
 /* Memories Introduction */
@@ -75,7 +59,15 @@
 }
 
 .memories-intro h1 {
-    color: #a66d89;
+    color: #000000;
+}
+.memories-intro h1 {
+    background-color: #8f7c88;
+    padding: 45px 35px;
+    border-radius: 28% 24% 30% 60% / 60% 40% 48% 45%;
+    text-align: center;
+    max-width: 750px;
+    margin: 50px auto;
 }
 
 .memories-intro p {
@@ -89,7 +81,7 @@
 }
 
 .video-section h2 {
-    color: #a66d89;
+    color: #806b78;
 }
 
 .video-section video {
@@ -104,21 +96,21 @@
     margin: 30px auto;
     padding: 25px;
     text-align: center;
-    background-color: #fdf2f7;
+    background-color: #806b78;
     border-radius: 25px;
-    color: #806b78;
+    color: #000000;
 }
 
 .memory-note h2 {
-    color: #a66d89;
+    color: #000000;
 }
 
 /* Footer */
 footer {
     text-align: center;
     padding: 20px;
-    color: #a66d89;
-    background-color: #f8eaf1;
+    color: #000000;
+    background-color: #806b78;
     border-radius: 20px;
 }
 
@@ -129,7 +121,7 @@ footer {
 <body>
 
         <nav>
-            <a href="Home.html"></a>
+            <a href="Home.html">Our Friend Group</a>
             <a href="About.html">About Us</a>
             <a href="Memories.html">Our Memories</a>
             <a href="Favorites.html">Our Favorites</a>
@@ -140,7 +132,7 @@ footer {
     <main>
 
         <section class="memories-intro">
-            <h1>Our Memories ♡</h1>
+            <h1>Our Memories </h1>
             <p>A little collection of moments, laughter, and memories we never want to forget.</p>
         </section>
 
@@ -167,13 +159,13 @@ footer {
     </main>
 
     <footer>
-        <p>Made with love and memories ♡</p>
+        <p>Made with love and memories </p>
         <p>Our Little World © 2026</p>
     </footer>
 
 
     <footer>
-        <p>Made with memories ♡</p>
+        <p>Made with memories </p>
     </footer>
 
 </body>

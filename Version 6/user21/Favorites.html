@@ -34,7 +34,7 @@
     <style>
         
 nav {
-    background-color: #000000;
+    background-color: #806b78;
     padding: 20px;
     display: flex;
     justify-content: center;
@@ -44,7 +44,7 @@ nav {
 }
 
 nav a {
-    color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
     text-decoration: none;
     font-size: 16px;
     font-weight: bold;
@@ -52,16 +52,17 @@ nav a {
 }
 
 nav a:hover {
-    color: #784e5e;
+    color: white;
 }
 
 /* Favorites Heading */
 .favorites-heading {
-    background-color: #8f7c88;
+    background-color: #000000;
     text-align: center;
     padding: 50px 25px;
     border-radius: 30px;
     margin: 30px auto;
+    color: white;
 }
 
 /* Table Container */
@@ -76,14 +77,14 @@ nav a:hover {
 .favorites-table table {
     width: 100%;
     border-collapse: collapse;
-    background-color: #000000;
+    background-color: #806b78;
     text-align: center;
 }
 
 /* Table Headers */
 .favorites-table th {
-    background-color: #050003;
-    color: #b39eab;
+    background-color: rgb(0, 0, 0);
+    color: white;
     padding: 16px;
     font-size: 15px;
 }
@@ -91,13 +92,16 @@ nav a:hover {
 /* Table Cells */
 .favorites-table td {
     padding: 15px;
-    border-bottom: 1px solid #b39eab;
-    color: #b39eab;
+    border-bottom: 1px solid #000000;
+    color: #000000;
 }
 
+.favorites-table td:hover {
+    color: #ac5f5f;
+}
 /* Hover Effect */
 .favorites-table tbody tr:hover {
-    background-color: #987782;
+    background-color: #f4f4f4;
 }
 
 /* First Column */
@@ -112,23 +116,13 @@ nav a:hover {
         min-width: 1000px;
     }
 }
-table {
-    background-color: white;
-    border-radius: 12px;
-    overflow: hidden;
-}
 
-table th {
-    background-color: #f5dce8;
-    color: #654b5b;
-}
-
-table td {
-    padding: 15px;
-}
-
-.table-hover tbody tr:hover {
-    background-color: #fff0f6;
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #000000;
+    background-color: #806b78;
+    border-radius: 20px;
 }
     </style>
 </head>
@@ -357,8 +351,17 @@ table td {
 </section>
 
         </section>
-
     </main>
+
+    <footer>
+        <p>Our favorites</p>
+        <p>Our Little World © 2026</p>
+    </footer>
+
+
+    <footer>
+        <p>What we like</p>
+    </footer>
 
 </body>
 </html>
