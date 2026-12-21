@@ -68,6 +68,7 @@
             <script>
                 alert('Go Sabers!');
             </script>
+            <h1 onMouseover="alert('GO Sabers!');" value="Click Me!">Shakopee High School</h1>
             <!--PRINT-->
             <script>
                 function printWindow() {
@@ -120,8 +121,8 @@
                     <!-- CLICK-->
                     <div class="col-md-1">
                         <form>
-                            <input type="checkbox" id="Check" onmouseover="clickSimulation()">
-                            <input type="checkbox" id="Check" onmouseover="clickSimulation()">
+                            <input type="checkbox" id="Check">
+                            <input type="checkbox" id="Check2">
                         </form>
                     </div>
                     <!--DATE-->
@@ -215,7 +216,7 @@
             }
         </script>
         <script id="shopping">
-            const list = document.querySelector('#shoppingList');
+            const list = document.querySelector('#shoppingList ul');
             const input = document.getElementById('item');
             const button = document.getElementById('aggregating-list');
 
