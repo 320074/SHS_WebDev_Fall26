@@ -71,13 +71,83 @@
         <h1 class="text-left my-3">My JavaScript Examples</h1>
         <!-- Edit this line for the title of your page -->
         <!--↓↓↓↓↓↓↓↓↓↓↓↓↓↓ Put your content below this line ↓↓↓↓↓↓↓↓↓↓↓↓↓↓-->
+
+            <script src="JS/SampleJS.js"></script>
+
+        
         <div class="container-fluid">
             <div class="row">
-                <div class="col-sm-4" style="background-color:yellow;">PUT YOUR CODE HERE</div>
-                <div class="col-sm-4" style="background-color:orange;">PUT YOUR CODE HERE</div>
+                <div class="col-sm-4" style="background-color:yellow;"> <center><p id="textChange"> My name is User ##</p></center></div>
+                <div class="col-sm-4" style="background-color:orange;">
+                    <center><button type="button" onclick="changeText()">Click if you like</button></center>
+                </div>
                 <div class="col-sm-4" style="background-color:yellow;">PUT YOUR CODE HERE</div>
             </div>
         </div>
+        
+        <div class="container">
+
+    <h1>Welcome to My Webpage!</h1>
+
+    <div class="row">
+
+        <!-- Feature 1: Change Text -->
+        <div class="col-md-6">
+            <h3>1. Change Text</h3>
+            <p id="textChange">My name is User!</p>
+            <button onclick="changeText()">Click Me</button>
+        </div>
+
+        <!-- Feature 2: Change Background -->
+        <div class="col-md-6">
+            <h3>2. Change Background Color</h3>
+            <button onclick="changeBackground()">Change Background</button>
+        </div>
+
+        <!-- Feature 3: Show Alert -->
+        <div class="col-md-6">
+            <h3>3. Alert Message</h3>
+            <button onclick="showAlert()">Click for a Message</button>
+        </div>
+
+        <!-- Feature 4: Show Current Date -->
+        <div class="col-md-6">
+            <h3>4. Display Date</h3>
+            <p id="date"></p>
+            <button onclick="showDate()">Show Date</button>
+        </div>
+
+        <!-- Feature 5: Hide Text -->
+        <div class="col-md-6">
+            <h3>5. Hide Text</h3>
+            <p id="hideText">You can make this paragraph disappear!</p>
+            <button onclick="hideText()">Hide Text</button>
+        </div>
+
+        <!-- Feature 6: Show Text -->
+        <div class="col-md-6">
+            <h3>6. Show Text Again</h3>
+            <button onclick="showText()">Show Text</button>
+        </div>
+
+        <!-- Feature 7: Change Font Size -->
+        <div class="col-md-6">
+            <h3>7. Change Font Size</h3>
+            <p id="fontText">Watch my text get bigger!</p>
+            <button onclick="changeFont()">Make Text Bigger</button>
+        </div>
+
+        <!-- Feature 8: Random Color -->
+        <div class="col-md-6">
+            <h3>8. Random Text Color</h3>
+            <p id="colorText">My text can change colors!</p>
+            <button onclick="randomColor()">Change Text Color</button>
+        </div>
+
+    </div>
+</div>
+
+
     </main>
     <!--↑↑↑↑↑↑↑↑↑↑ Make sure all your content is above this line ↑↑↑↑↑↑↑↑↑↑-->
 
@@ -92,3 +162,5 @@
 </body>
 
 </html>
+
+
